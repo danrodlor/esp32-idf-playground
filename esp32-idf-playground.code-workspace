@@ -1,0 +1,17 @@
+{
+    "folders": [
+        {
+            "name": "hello_world",
+            "path": "hello_world"
+        },
+        {
+            "name": "root",
+            "path": "."
+        }
+    ],
+    "settings": {
+        "files.exclude": {
+            "hello_world": true,
+        }
+    }
+}

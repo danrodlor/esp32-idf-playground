@@ -1,0 +1,5 @@
+# ESP-IDF build folders and artifacts
+**/build/
+
+# VSCode metadata
+**/.vscode/
